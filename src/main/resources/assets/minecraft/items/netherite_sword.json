@@ -1,0 +1,15 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:keybind_down",
+    "keybind": "key.fabricvisuals.knife_skin",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "fabricvisuals:item/butterfly_knife"
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_sword"
+    }
+  }
+}

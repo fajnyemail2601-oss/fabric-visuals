@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "fabricvisuals",
+  "version": "${version}",
+  "name": "Fabric Visuals",
+  "description": "Menu z efektami wizualnymi: swiecaca czapka, noz motylkowy, nieba, jump circles i efekty walki.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.visuals.fabricvisuals.VisualsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
